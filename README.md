@@ -1,4 +1,4 @@
-# <a href="https://www.linkedin.com/in/shaneebanks/">Shane Ebanks's</a> IT and Cybersecurity Project Portfolio 💻
+# <a href="https://www.linkedin.com/in/shaneebanks/">Shane Ebanks's</a> Identity and Access Management Portfolio 💻
 
 IAM and identity governance professional pursuing IAM, IGA, and ICAM roles, with experience in financial services, defense contracting, and the U.S. Army. Hands-on across the identity lifecycle: identity proofing and enrollment, credential issuance and revocation, joiner-mover-leaver provisioning, access certification, privileged access management, and physical and logical access control. Built a 10-control identity program in Microsoft Entra ID P2 covering IAM, PAM, and IGA, and have worked in SailPoint IdentityIQ, LenelS2, ServiceNow, Symmetry, DISS, and JIRA. Also experienced in the NIST Risk Management Framework, NIST SP 800-53 control assessment, and identity risk assessment.
 
