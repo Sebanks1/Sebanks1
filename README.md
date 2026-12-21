@@ -14,12 +14,12 @@ IAM and identity governance professional pursuing IAM, IGA, and ICAM roles, with
   
 ## 🚀 Identity and Access Governance (RMF) Project V2.0
 
-- **[Identity and Access Governance Case Study V2.0]()**
+- **[Identity and Access Governance Case Study V2.0](https://github.com/Sebanks1/IAM-IGA-RMF-Case-Study)**
 
 
 ## 📈 NIST Identity Risk Assessment Plan V2.0
 
-- **[Identity Risk Assessment Plan V2.0]()**
+- **[Identity Risk Assessment Plan V2.0](https://github.com/Sebanks1/Identity-Risk-Assessment)**
 
 
 ## 🚀 Risk Management Framework (RMF) Project V1.0
