@@ -15,12 +15,12 @@ IAM and identity governance professional pursuing IAM, IGA, and ICAM roles, with
 - **[Identity and Access Management (IAM) Entra ID Hands-on Lab Series.](https://github.com/Sebanks1/IAM_SC-300_labs)**
 
   
-## 🚀 Identity and Access Governance (RMF) Project V2.0
+## 🚀 IAM Risk and Control Case Study V2.0
 
-- **[Identity and Access Governance Case Study V2.0](https://github.com/Sebanks1/IAM-IGA-RMF-Case-Study/blob/main/IAM_Risk_and_Control_Case_Study_v2.pdf)**
+- **[IAM Risk and Control Case Study V2.0](https://github.com/Sebanks1/IAM-IGA-RMF-Case-Study/blob/main/IAM_Risk_and_Control_Case_Study_v2.pdf)**
 
 
-## 📈 NIST Identity Risk Assessment Plan V2.0
+## 📈 Identity Risk Assessment Plan V2.0
 
 - **[Identity Risk Assessment Plan V2.0](https://github.com/Sebanks1/Identity-Risk-Assessment/blob/main/Identity_Risk_Assessment_Plan_v2.0.pdf)**
 
